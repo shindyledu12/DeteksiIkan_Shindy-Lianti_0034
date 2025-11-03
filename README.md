@@ -1,0 +1,1 @@
+# DeteksiIkan_Shindy-Lianti_0034
